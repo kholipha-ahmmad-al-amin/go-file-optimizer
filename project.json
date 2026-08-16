@@ -1,0 +1,17 @@
+{
+  "number": 228,
+  "name": "go-file-optimizer",
+  "title": "Go File Optimizer",
+  "niche": "parallel file integrity inspection",
+  "target_user": "DevOps learners",
+  "primary_skill": "Go CLI design",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "go",
+  "kind": "go",
+  "workflow": "choose a better allocation or sequence under constraints for parallel file integrity inspection.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain go-file addresses parallel file integrity inspection; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 23,
+  "workflow_index": 8
+}
